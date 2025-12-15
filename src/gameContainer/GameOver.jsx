@@ -9,7 +9,7 @@ const GameOver = ({ winner, draw, onRestart }) => {
 
         {winner && (
           <p className="text-lg mb-6">
-            Winner is{" "}
+            Winner is
             <span className="font-semibold text-blue-600 uppercase">
               {winner}
             </span>
